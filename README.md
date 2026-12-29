@@ -57,4 +57,11 @@ Paste the text of [examples/sample-career.md](examples/sample-career.md) into a 
 
 See the [privacy policy](PRIVACY.md).
 
+## Commits and releases
+
+Commit messages and pull request titles follow [Conventional Commits](https://www.conventionalcommits.org/), for example `feat: add a weekly digest` or `fix: stop repeating adverts`. Pull requests are squash-merged, so the PR title becomes the commit message on `main`. A check named "PR title" fails when the title is not conventional.
+
+Releases use [release-please](https://github.com/googleapis/release-please). After commits land on `main`, it opens a release PR that sets the next version (from `feat`, `fix` and `!` breaking changes) in the plugin manifests and updates `CHANGELOG.md`. Merging that PR creates the `vX.Y.Z` tag and the GitHub release.
+
+
 Made by [Oikon](https://oikon.ai). MIT license. Not connected with LinkedIn or Google.
