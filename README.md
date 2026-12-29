@@ -36,7 +36,7 @@ Paste the text of [examples/sample-career.md](examples/sample-career.md) into a 
 
 - Apply for jobs, search job boards or write your résumé.
 - Send anything. It writes a message for you to copy.
-- Connect to LinkedIn. LinkedIn doesn't share who you know with other apps, so you share a PDF or a data export you download yourself, and name the people who matter.
+- Connect to LinkedIn. LinkedIn doesn't share who you know with other apps, so you share a PDF or a data export you get yourself, and name the people who matter.
 - Score your profile or compare you with your network.
 - Look people up, or go through your inbox for contacts.
 - Give legal, tax or financial advice.

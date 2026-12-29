@@ -21,7 +21,7 @@ Take people from the user's **Career notes** if they gave them, or from what the
 
 If there is no list, ask: "Who would you call if you wanted honest advice about work? Name up to ten, with a few words on each: how you know them, and anything you remember." If they get stuck, suggest a former manager, someone who left before they did, someone they helped, someone they met once and liked, and someone two steps ahead of them. Three names are enough to start.
 
-A LinkedIn connections file can help them remember names. They download it from LinkedIn's settings and add it to the chat. Use it only to list names for them to choose from.
+A LinkedIn connections file can help them remember names. They get it from their LinkedIn data export and add it to the chat. Use it only to list names for them to choose from.
 
 ## 2. Check the last contact
 

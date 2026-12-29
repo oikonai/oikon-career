@@ -6,7 +6,7 @@ Oikon Career is a plugin for AI assistants, including Claude, Codex and ChatGPT.
 
 ## What Oikon collects
 
-Nothing from your use of the plugin. Your answers, your notes, your email and your calendar are never sent to Oikon, and the plugin has no tracking. The platform that distributes the plugin may show us totals about it, such as how many people installed it. Those don't tell us who you are.
+Nothing from your use of the plugin. Your answers, your notes, your email and your calendar are never sent to Oikon, and the plugin has no tracking. The platform that distributes the plugin may show us totals about it, such as how many people added it. Those don't tell us who you are.
 
 ## What the plugin uses
 
@@ -16,7 +16,7 @@ Nothing from your use of the plugin. Your answers, your notes, your email and yo
 
 ## A LinkedIn export, if you give one
 
-You download it from LinkedIn and give it to the assistant yourself. The plugin reads only the messages and connections it needs, leaves out email addresses and phone numbers, and keeps nothing. LinkedIn's copy and your chat are governed by their own settings.
+You get it from LinkedIn and give it to the assistant yourself. The plugin reads only the messages and connections it needs, leaves out email addresses and phone numbers, and keeps nothing. LinkedIn's copy and your chat are governed by their own settings.
 
 ## People you mention
 
@@ -24,7 +24,7 @@ They haven't signed up, you have. The plugin tells the assistant not to contact 
 
 ## Where your data goes
 
-Mail and events go from Google to your assistant through Google's Gmail and Calendar apps or connectors. Google handles them under [Google's privacy policy](https://policies.google.com/privacy). Your assistant's provider handles them under its own privacy policy and your account settings. We don't sell or share your data, because we never have it.
+Mail and events go from Google to your assistant through Google's Gmail and Calendar apps or connectors. Google handles them under Google's privacy policy. Your assistant's provider handles them under its own privacy policy and your account settings. We don't sell or share your data, because we never have it.
 
 If your employer provides your assistant account or mailbox, your employer may be able to see what's in it. Use your own.
 
