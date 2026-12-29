@@ -1,0 +1,28 @@
+{
+  "name": "oikon-career",
+  "displayName": "Oikon Career",
+  "version": "0.7.0",
+  "description": "Lists every recruiter who has written to you in Gmail or LinkedIn, with the role, pay and what they wanted. Also a check-in on the job you have, for people who aren't job hunting. Try it with pasted text, no connection needed.",
+  "author": {
+    "name": "Oikon",
+    "email": "support@oikon.ai",
+    "url": "https://oikon.ai"
+  },
+  "homepage": "https://career.oikon.ai",
+  "repository": "https://github.com/oikonai/oikon-career",
+  "license": "MIT",
+  "keywords": [
+    "career",
+    "career-planning",
+    "recruiters",
+    "networking",
+    "gmail"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/oikonai/oikon-career#readme",
+  "supportUrl": "https://github.com/oikonai/oikon-career/issues",
+  "privacyPolicyUrl": "https://github.com/oikonai/oikon-career/blob/main/PRIVACY.md",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "skills": "./skills/",
+  "apps": "./.app.json"
+}
